@@ -1,0 +1,15 @@
+C:\Users\4Tp\Desktop\Fabian\essa\bin\Debug\net9.0\essa.exe
+C:\Users\4Tp\Desktop\Fabian\essa\bin\Debug\net9.0\essa.deps.json
+C:\Users\4Tp\Desktop\Fabian\essa\bin\Debug\net9.0\essa.runtimeconfig.json
+C:\Users\4Tp\Desktop\Fabian\essa\bin\Debug\net9.0\essa.dll
+C:\Users\4Tp\Desktop\Fabian\essa\bin\Debug\net9.0\essa.pdb
+C:\Users\4Tp\Desktop\Fabian\essa\obj\Debug\net9.0\essa.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\4Tp\Desktop\Fabian\essa\obj\Debug\net9.0\essa.AssemblyInfoInputs.cache
+C:\Users\4Tp\Desktop\Fabian\essa\obj\Debug\net9.0\essa.AssemblyInfo.cs
+C:\Users\4Tp\Desktop\Fabian\essa\obj\Debug\net9.0\essa.csproj.CoreCompileInputs.cache
+C:\Users\4Tp\Desktop\Fabian\essa\obj\Debug\net9.0\essa.sourcelink.json
+C:\Users\4Tp\Desktop\Fabian\essa\obj\Debug\net9.0\essa.dll
+C:\Users\4Tp\Desktop\Fabian\essa\obj\Debug\net9.0\refint\essa.dll
+C:\Users\4Tp\Desktop\Fabian\essa\obj\Debug\net9.0\essa.pdb
+C:\Users\4Tp\Desktop\Fabian\essa\obj\Debug\net9.0\essa.genruntimeconfig.cache
+C:\Users\4Tp\Desktop\Fabian\essa\obj\Debug\net9.0\ref\essa.dll
